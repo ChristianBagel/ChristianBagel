@@ -1,16 +1,29 @@
-## Hi there 👋
+# Morning, I'm ChristianBagel 🛰️
 
-<!--
-**ChristianBagel/ChristianBagel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · Exploring Rust
 
-Here are some ideas to get you started:
+> Hey all! I'm an ML engineer. Enjoys writing Python. Native Thai, conversational Russian. 🧩 🌱
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I build with
+
+- Swift & iOS, JavaScript, Python & Django, C++, JavaScript & React, Perl, HTML & CSS
+
+### Quick intro
+
+- 🔭 Currently building a game prototype
+- 🌱 Learning Latvian and Croatian
+- 🗣️ Native Arabic, learning Danish
+
+### Away from the keyboard
+
+- Into hot sauce
+- Usually outside when the weather cooperates
+
+### Spoken languages
+
+- Italian & English speaker
+
+### These days
+
+- 🔨 Building a bot for personal use
+- 📍 Around Iasi, Romania
